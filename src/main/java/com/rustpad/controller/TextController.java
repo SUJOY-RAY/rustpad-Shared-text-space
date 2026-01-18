@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.RestController;
 import com.rustpad.dto.DeleteRequest;
 import com.rustpad.dto.InsertRequest;
 import com.rustpad.model.CRDTCharacter;
-import com.rustpad.model.CRDTTextBuffer;
+import com.rustpad.service.CRDTTextBuffer;
 
 import lombok.RequiredArgsConstructor;
 
