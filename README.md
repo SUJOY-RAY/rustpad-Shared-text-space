@@ -243,3 +243,9 @@ Returns all characters, including deleted ones.
 **GET** `/replicaId`
 
 Returns the unique ID for this replica.
+
+# Build command
+Run this from the project root
+```maven
+mvn clean package
+```
